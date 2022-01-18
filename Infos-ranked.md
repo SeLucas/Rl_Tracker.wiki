@@ -39,4 +39,7 @@ tournoi = rltracker.tournoi("pseudo")
 ### Le nombre de game
 
 ```ruby
-nombre_de_game = rltracker."mode de jeu"_nb
+nombre_de_game = rltracker."mode de jeu"_nb("pseudo")
+
+solo_nb = rltracker.solo_nb("pseudo")
+```
