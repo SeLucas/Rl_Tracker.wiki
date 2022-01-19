@@ -4,6 +4,13 @@
 import from RlApi import*
 ```
 
+### Les récompenses de rang
+
+```ruby
+recompenses = rltracker.seasonReward("pseudo")
+nombre_wins_reompenses_saison = rltracker.seasonReward_wins("pseudo")
+pourcentage_reompenses_saison = rltracker.seasonReward_pourcent("pseudo")
+
 ### Les modes normaux
 
 ```ruby
@@ -39,7 +46,7 @@ tournoi = rltracker.tournoi("pseudo")
 ### Les infos supplémentaires
 
 
-exemple = rltracker. "mode de jeu" _ "info" ("pseudo")
+exemple = rltracker. " mode de jeu " _ " info " ("pseudo")
 
 ```ruby
 #nombre de game
