@@ -4,6 +4,13 @@
 import from RlApi import*
 ```
 
+### La saison actuelle
+
+```ruby
+saison = rltracker.saison("pseudo")
+```
+
+
 ### Les récompenses de rang
 
 ```ruby
