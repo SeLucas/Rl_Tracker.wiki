@@ -7,7 +7,7 @@ import from RlApi import*
 ### La saison actuelle
 
 ```ruby
-saison = rltracker.saison("pseudo")
+saison = rltracker.saison()
 ```
 
 
