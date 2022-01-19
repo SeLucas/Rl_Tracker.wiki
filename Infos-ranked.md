@@ -36,10 +36,21 @@ dropshot = rltracker.dropshot("pseudo")
 tournoi = rltracker.tournoi("pseudo")
 ```
 
-### Le nombre de game
+### Les infos supplémentaires
+
+
+exemple = rltracker. "mode de jeu" _ "info" ("pseudo")
 
 ```ruby
-nombre_de_game = rltracker."mode de jeu"_nb("pseudo")
+#nombre de game
+solo_nombre_de_game = rltracker.solo_nb("pseudo")
 
-solo_nb = rltracker.solo_nb("pseudo")
+#winstreak
+solo_winstreaks = rltracker.solo_ws("pseudo")
+
+#pourcentage
+solo_pourcentage = rltracker.solo_pourcent("pseudo")
+
+#divisions
+solo_division = rltracker.solo_div("pseudo")
 ```
