@@ -10,6 +10,7 @@ import from RlApi import*
 recompenses = rltracker.seasonReward("pseudo")
 nombre_wins_reompenses_saison = rltracker.seasonReward_wins("pseudo")
 pourcentage_reompenses_saison = rltracker.seasonReward_pourcent("pseudo")
+```
 
 ### Les modes normaux
 
