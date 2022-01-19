@@ -1,1 +1,1 @@
-# info sur le joueur
+# Les infos sur le joueur
